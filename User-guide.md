@@ -1,4 +1,4 @@
-Basic user guide. Should you need particular information, you can contact me: janklos@protonmail.com.
+Basic user guide. Should you need any particular information, you can contact me: janklos@protonmail.com.
 
 ## Importing/exporting model from/to an XML file and visualizing it
 
