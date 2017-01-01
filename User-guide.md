@@ -24,7 +24,9 @@ could be made as follows:
 
 ## Creating model from scratch
 
-Let’s say user wants to create the model presented on Figure 5.1.
+Let’s say user wants to create the model presented in the image:
+
+[[wiki_img/modelExample.pdf]]
 
 This is how to create these elements, requirements and one decision table. Note that this
 code is incomplete, it just shows basic operations:
