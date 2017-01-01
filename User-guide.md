@@ -1,5 +1,3 @@
-# User guide
-
 Basic user guide. For more information you can contact me.
 
 ## Importing/exporting model from/to an XML file and visualizing it
