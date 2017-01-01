@@ -26,7 +26,7 @@ could be made as follows:
 
 Let’s say user wants to create the model presented in the image:
 
-[[wiki_img/modelExample.png]]
+![](https://github.com/jan-klos/dmn_python/blob/master/wiki_img/modelExample.png)
 
 This is how to create these elements, requirements and one decision table. Note that this
 code is incomplete, it just shows basic operations:
