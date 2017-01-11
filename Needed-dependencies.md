@@ -16,4 +16,4 @@ In order to use the DMN library, you need to run:
 
     sudo pip3 install IPython
 
-sudo apt-get install python-pydot
+    sudo apt-get install python-pydot
