@@ -1,5 +1,9 @@
 Basic user guide. Should you need any particular information, you can contact me: janklos@protonmail.com.
 
+## Installation
+
+`pip3 install dmn_python`
+
 ## Importing/exporting model from/to an XML file and visualizing it
 
 Example of these operations can be found in `tests/test_example_from_manual`.
